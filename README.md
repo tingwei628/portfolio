@@ -1,6 +1,8 @@
 ### Side Projects
 - [barukanOS](https://github.com/tingwei628/barukanOS) : x86-64 hobby operating system
 
+- [yeeKV](https://github.com/tingwei628/yeeKV) : A simple Redis-like key-value store written in Go
+
 - [Unofficial_ECPayAIO_Net](https://github.com/0xc0dec0ffeelab/Unofficial_ECPayAIO_Net) : Unofficial ECPayAIO_Net package support .NET 8 
 
 - [urlshortener](https://github.com/tingwei628/pgo/tree/main/urlshortener) : URL shortener in Go
