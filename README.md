@@ -21,15 +21,15 @@
 ### Open Source Contribution
 
 C#
-- [DynamicExpresso](https://github.com/davideicardi/DynamicExpresso/pull/142) : Added support of accessing index of dynamic object #142
-- [workflow-core](https://github.com/danielgerlag/workflow-core/pull/630) : add .Decide example into /docs #630
+- DynamicExpresso : Added support of accessing index of dynamic object [#142](https://github.com/davideicardi/DynamicExpresso/pull/142)
+- workflow-core : add .Decide example into /docs [#630](https://github.com/danielgerlag/workflow-core/pull/630)
 
 Go
-- [redis-operator](https://github.com/OT-CONTAINER-KIT/redis-operator/pull/1559) : fix: maxMemoryPercentOfLimit missing in helm charts #1559
-- [xk6-sql](https://github.com/imiric/xk6-sql/pull/2) : add MSSQL driver #2
+- redis-operator : fix: maxMemoryPercentOfLimit missing in helm charts [#1559](https://github.com/OT-CONTAINER-KIT/redis-operator/pull/1559)
+- xk6-sql : add MSSQL driver [#2](https://github.com/imiric/xk6-sql/pull/2)
 
 JavaScript
-- [cdnjs](https://github.com/cdnjs/cdnjs/pull/11981) : Add Modaal w/ npm auto-update #11981
+- cdnjs : Add Modaal w/ npm auto-update [#11981](https://github.com/cdnjs/cdnjs/pull/11981)
 
 
 ### Blog
