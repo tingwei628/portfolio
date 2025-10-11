@@ -25,6 +25,7 @@ C#
 - [workflow-core](https://github.com/danielgerlag/workflow-core/pull/630) : add .Decide example into /docs #630
 
 Go
+- [redis-operator](https://github.com/OT-CONTAINER-KIT/redis-operator/pull/1559) : fix: maxMemoryPercentOfLimit missing in helm charts #1559
 - [xk6-sql](https://github.com/imiric/xk6-sql/pull/2) : add MSSQL driver #2
 
 JavaScript
