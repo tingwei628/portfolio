@@ -1,4 +1,6 @@
 ### Side Projects
+- [my-gpt](https://github.com/tingwei628/my-gpt) : A small GPT built in C# with ILGPU, featuring GPU training
+  
 - [barukanOS](https://github.com/tingwei628/barukanOS) : x86-64 hobby operating system
 
 - [yeeKV](https://github.com/tingwei628/yeeKV) : A simple Redis-like key-value store written in Go
